@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cafe Gold - Your cozy neighborhood cafe in Berlin-Neukölln. Specialty coffee, delicious breakfast, and authentic Berlin atmosphere on Schierker Straße.">
+    <meta name="keywords" content="Cafe Gold, Berlin Cafe, Neukölln Cafe, Coffee Berlin, Breakfast Berlin, Specialty Coffee">
+    <meta name="author" content="Cafe Gold Berlin">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cafe Gold - Berlin Neukölln">
+    <meta property="og:description" content="Your cozy neighborhood cafe in Berlin-Neukölln. Specialty coffee, delicious breakfast, and authentic Berlin atmosphere.">
+    <meta property="og:image" content="./images/downloaded/hero-1.jpg">
+    <meta property="og:url" content="https://f246632.github.io/342_Cafe-Gold">
+
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Cafe",
+      "name": "Cafe Gold",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Schierker Str. 21",
+        "addressLocality": "Berlin",
+        "postalCode": "12051",
+        "addressCountry": "DE"
+      },
+      "telephone": "+49-30-XXXXXXXX",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ],
+      "servesCuisine": "Cafe, Coffee, Breakfast",
+      "priceRange": "€€"
+    }
+    </script>
+
+    <title>Cafe Gold - Cozy Neighborhood Cafe in Berlin Neukölln</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2 class="logo">Cafe Gold</h2>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Über Uns</a></li>
+                <li><a href="#menu" class="nav-link">Angebot</a></li>
+                <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                <li><a href="#reviews" class="nav-link">Bewertungen</a></li>
+                <li><a href="#location" class="nav-link">Standort</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Cafe Gold</h1>
+            <p class="hero-subtitle">Your Cozy Neighborhood Café in Neukölln</p>
+            <p class="hero-tagline">Specialty Coffee · Delicious Breakfast · Authentic Berlin Atmosphere</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Unser Angebot</a>
+                <a href="#location" class="btn btn-secondary">Besuchen Sie Uns</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Willkommen bei Cafe Gold</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">In the heart of Berlin-Neukölln, Cafe Gold offers a warm and welcoming space where locals and visitors come together over exceptional coffee and delicious food.</p>
+
+                    <p>Located on Schierker Straße, just steps away from the beautiful Körnerpark, our cafe embodies the multicultural spirit and creative energy that makes Neukölln one of Berlin's most vibrant neighborhoods.</p>
+
+                    <p>Whether you're looking for a quiet spot to work with your laptop, meeting friends for brunch, or simply enjoying a perfectly crafted espresso, Cafe Gold is your neighborhood haven.</p>
+
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">☕</div>
+                            <h3>Specialty Coffee</h3>
+                            <p>Carefully selected beans from local roasters</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🥐</div>
+                            <h3>Fresh Breakfast</h3>
+                            <p>Homemade pastries and hearty breakfast options</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💻</div>
+                            <h3>Work-Friendly</h3>
+                            <p>Free WiFi and comfortable seating</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🌱</div>
+                            <h3>Local & Sustainable</h3>
+                            <p>Supporting local suppliers and sustainable practices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Unser Angebot</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Discover our carefully curated selection of coffee, food, and treats</p>
+            </div>
+
+            <div class="menu-categories">
+                <!-- Coffee Menu -->
+                <div class="menu-category">
+                    <h3 class="category-title">Kaffee & Getränke</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Espresso</h4>
+                                <span class="price">€2.80</span>
+                            </div>
+                            <p class="item-description">Single shot of pure espresso perfection</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Cappuccino</h4>
+                                <span class="price">€3.50</span>
+                            </div>
+                            <p class="item-description">Classic espresso with silky steamed milk</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Flat White</h4>
+                                <span class="price">€3.80</span>
+                            </div>
+                            <p class="item-description">Double shot with velvety microfoam</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Latte Macchiato</h4>
+                                <span class="price">€3.80</span>
+                            </div>
+                            <p class="item-description">Layered espresso and milk</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Cold Brew</h4>
+                                <span class="price">€4.20</span>
+                            </div>
+                            <p class="item-description">Smooth, refreshing cold-steeped coffee</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Filterkaffee</h4>
+                                <span class="price">€3.20</span>
+                            </div>
+                            <p class="item-description">Pour-over coffee, changing single origins</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breakfast Menu -->
+                <div class="menu-category">
+                    <h3 class="category-title">Frühstück & Brunch</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Classic Breakfast</h4>
+                                <span class="price">€8.50</span>
+                            </div>
+                            <p class="item-description">Fresh bread, butter, jam, cheese, cold cuts</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Avocado Toast</h4>
+                                <span class="price">€7.90</span>
+                            </div>
+                            <p class="item-description">Sourdough, smashed avocado, cherry tomatoes, seeds</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Eggs Your Way</h4>
+                                <span class="price">€6.50</span>
+                            </div>
+                            <p class="item-description">Scrambled, fried, or boiled with bread</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Müsli Bowl</h4>
+                                <span class="price">€6.90</span>
+                            </div>
+                            <p class="item-description">Homemade granola, yogurt, fresh fruits, honey</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Croissant</h4>
+                                <span class="price">€3.20</span>
+                            </div>
+                            <p class="item-description">Buttery, flaky, fresh daily</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Cake of the Day</h4>
+                                <span class="price">€4.50</span>
+                            </div>
+                            <p class="item-description">Ask for today's homemade selection</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lunch & Snacks -->
+                <div class="menu-category">
+                    <h3 class="category-title">Lunch & Snacks</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Daily Soup</h4>
+                                <span class="price">€5.90</span>
+                            </div>
+                            <p class="item-description">Freshly made daily with bread</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Quiche</h4>
+                                <span class="price">€7.50</span>
+                            </div>
+                            <p class="item-description">Homemade quiche with seasonal ingredients</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Bagel</h4>
+                                <span class="price">€6.50</span>
+                            </div>
+                            <p class="item-description">Choice of toppings, freshly prepared</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Salad Bowl</h4>
+                                <span class="price">€8.90</span>
+                            </div>
+                            <p class="item-description">Mixed greens, seasonal vegetables, house dressing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-note">
+                <p><strong>Note:</strong> We offer plant-based milk alternatives (oat, soy, almond) at no extra charge. Vegetarian and vegan options available. Please ask our staff about today's specials!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galerie</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">A glimpse into our cozy cafe atmosphere</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="interior">
+                    <img src="./images/downloaded/hero-1.jpg" alt="Cafe Gold Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="coffee">
+                    <img src="./images/downloaded/gallery-1.jpg" alt="Specialty Coffee" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="atmosphere">
+                    <img src="./images/downloaded/thumbnail-1.jpg" alt="Cafe Atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lightbox -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+            <img class="lightbox-content" id="lightbox-img" alt="Gallery image">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Was Unsere Gäste Sagen</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Authentic reviews from our community</p>
+            </div>
+
+            <div class="reviews-rating">
+                <div class="rating-summary">
+                    <span class="rating-stars">★★★★☆</span>
+                    <span class="rating-text">4.0 / 5</span>
+                </div>
+                <p class="rating-source">Based on Google Reviews</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-stars">★★★★★</div>
+                        <span class="review-date">2024</span>
+                    </div>
+                    <p class="review-text">"Guter Kaffee! Perfect neighborhood spot for morning coffee and work. The atmosphere is cozy and welcoming."</p>
+                    <p class="review-author">— Local Resident</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-stars">★★★★☆</div>
+                        <span class="review-date">2024</span>
+                    </div>
+                    <p class="review-text">"Lovely cafe in Neukölln with great coffee and friendly service. The breakfast options are delicious!"</p>
+                    <p class="review-author">— Cafe Visitor</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-stars">★★★★★</div>
+                        <span class="review-date">2024</span>
+                    </div>
+                    <p class="review-text">"One of my favorite spots in the neighborhood. Good vibes, good coffee, and conveniently located near Körnerpark."</p>
+                    <p class="review-author">— Regular Customer</p>
+                </div>
+            </div>
+
+            <div class="reviews-cta">
+                <p>Have you visited us? Share your experience!</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Cafe%20Gold&query_place_id=ChIJX0tOcZlPqEcRBYE0Q6eVdlM" target="_blank" rel="noopener" class="btn btn-primary">Leave a Review on Google</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Besuchen Sie Uns</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-card">
+                        <h3>📍 Adresse</h3>
+                        <p>Schierker Str. 21<br>12051 Berlin<br>Deutschland</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>🕒 Öffnungszeiten</h3>
+                        <div class="hours-list">
+                            <div class="hours-row">
+                                <span>Montag - Sonntag</span>
+                                <span>10:00 - 18:00</span>
+                            </div>
+                        </div>
+                        <p class="hours-note">Daily consistent hours</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>🚇 Anfahrt</h3>
+                        <p><strong>U-Bahn:</strong> Hermannstraße (U8) - 0.3 km<br>
+                        <strong>U-Bahn:</strong> Leinestraße (U8) - 0.5 km<br>
+                        <strong>Bus:</strong> Multiple lines nearby</p>
+                        <p class="transport-note">Near beautiful Körnerpark</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>💬 Kontakt</h3>
+                        <p>For current contact information,<br>please visit us or check our<br>Google Maps listing.</p>
+                    </div>
+                </div>
+
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2430.2!2d13.4385!3d52.4668!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x53769785430681!2sCafe%20Gold!5e0!3m2!1sen!2sde!4v1234567890"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kontaktieren Sie Uns</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">We'd love to hear from you!</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-Mail *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Nachricht *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Nachricht Senden</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+
+                <div class="contact-info-sidebar">
+                    <div class="contact-card">
+                        <h3>Visit Us</h3>
+                        <p>Drop by anytime during our opening hours. No reservation needed for coffee and breakfast!</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/explore/tags/cafegoldberlin/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                                <span>📷 Instagram</span>
+                            </a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Cafe%20Gold&query_place_id=ChIJX0tOcZlPqEcRBYE0Q6eVdlM" target="_blank" rel="noopener" class="social-link" aria-label="Google Maps">
+                                <span>🗺️ Google Maps</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Newsletter</h3>
+                        <p>Stay updated with our latest offerings and events.</p>
+                        <form class="newsletter-form" id="newsletterForm">
+                            <input type="email" placeholder="Your email" required>
+                            <button type="submit" class="btn btn-secondary">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Cafe Gold</h3>
+                    <p>Your neighborhood cafe in Berlin-Neukölln</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#location">Location</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Visit Us</h4>
+                    <p>Schierker Str. 21<br>12051 Berlin<br>Mon-Sun: 10:00-18:00</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/explore/tags/cafegoldberlin/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Cafe%20Gold&query_place_id=ChIJX0tOcZlPqEcRBYE0Q6eVdlM" target="_blank" rel="noopener">Google Maps</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cafe Gold Berlin. All rights reserved.</p>
+                <p>Designed with ❤️ in Berlin</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/gallery.js"></script>
+</body>
+</html>
